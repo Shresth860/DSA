@@ -1,0 +1,60 @@
+ psuedocode  of the SampleQues
+
+// Better Approach 
+
+
+START
+
+Read the array 
+
+Calculate the size of the array
+
+create the temporary array whose size is 51(0-50) which store the array element freq
+
+FOR i = 0 TO N-1
+    INCREASE frequency[array[i]] BY 1
+END FOR
+
+
+Input the number of Queries q
+  
+
+FOR i = 0 TO Q-1
+    INPUT query
+    PRINT frequency[query]
+END FOR
+
+STOP
+
+
+
+// BEST Approach
+
+
+START
+
+INPUT array size N
+READ array elements
+
+INITIALIZE HashMap<Integer, Integer> freq
+
+FOR i = 0 TO N-1
+
+    freq.put(
+        arr[i],
+        freq.getOrDefault(arr[i], 0) + 1
+    )
+
+END FOR
+
+INPUT number of queries Q
+
+FOR i = 0 TO Q-1
+
+    INPUT query
+
+    PRINT freq.getOrDefault(query, 0)
+
+END FOR
+
+STOP
